@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NEXTWEAR | Wear your style</title>
+<meta name="description" content="NEXTWEAR is launching soon: hoodies, trousers, shirts, jackets and dresses. See the first collection and build a look on him or her.">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" href="favicon.svg">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="curtain" aria-hidden="true"><i></i><i></i><svg class="logo " viewBox="150 50 352 292" aria-hidden="true"><path class="w" d="M264 58L337 58L331 99L290 99L278 161L273 145L273 136L280 88ZM405 58L494 58L401 264L342 287L350 200L331 230L358 104L363 96L393 123L394 161L427 89Z"/><path class="n" fill-rule="evenodd" d="M175 107L253 107L279 191L298 107L350 107L305 312L275 335L232 214L210 316L158 316L197 137ZM213 118L220 115L227 118L234 115L241 118L257 151L252 156L242 145L242 159L213 159L213 145L202 156L197 152Z"/></svg></div>
+<a class="skip" href="#shop">Skip to the clothes</a>
+<header id="top">
+  <a class="brand" href="#hero" aria-label="NEXTWEAR, top of page"><svg class="logo " viewBox="150 50 352 292" aria-hidden="true"><path class="w" d="M264 58L337 58L331 99L290 99L278 161L273 145L273 136L280 88ZM405 58L494 58L401 264L342 287L350 200L331 230L358 104L363 96L393 123L394 161L427 89Z"/><path class="n" fill-rule="evenodd" d="M175 107L253 107L279 191L298 107L350 107L305 312L275 335L232 214L210 316L158 316L197 137ZM213 118L220 115L227 118L234 115L241 118L257 151L252 156L242 145L242 159L213 159L213 145L202 156L197 152Z"/></svg><b>NEXTWEAR</b></a>
+  <nav aria-label="Main"><a href="#shop">Shop</a><a href="#fit">Build a look</a><a href="#about">About</a></nav>
+  <button id="bagb" type="button">Bag <i id="bagn">0</i></button>
+</header>
+<main>
+<section id="hero" aria-label="Featured looks"><h1 class="sr">NEXTWEAR. Wear your style.</h1><div id="slides"></div>
+  <div id="dots"><button id="pause" type="button" aria-label="Pause the slideshow"></button></div></section>
+<div class="bands" aria-hidden="true"><div class="band a"><p></p></div><div class="band b"><p></p></div></div>
+<section id="shop"><div class="head"><h2 class="split">The first drop</h2><p>Fourteen pieces, up to five colours each. Tap a colour to change it, tap a piece to look closer.</p></div>
+  <div id="filters" role="group" aria-label="Show"></div><div id="grid"></div></section>
+<section id="fit"><div class="disc" aria-hidden="true"></div><div class="stage" id="stage"></div>
+  <div class="ctl"><h2 class="split">Build a look</h2><p>Pick who you are dressing, then flick through the rail.</p><div id="ctl"></div></div></section>
+<section id="pin" aria-label="Quality meets style"><div class="hold"><span class="q">Quality</span><span class="m">meets</span><img src="img/look-3.webp" alt="Mannequin in the Varsity Jacket" width="860" height="1660" loading="lazy"><span class="s">Style</span></div></section>
+<section id="about"><h2 class="sr">What we promise</h2>
+  <article class="g1"><h3>Premium quality</h3><p>Heavy fleece, combed cotton and brushed flannel. Clothes with some weight to them.</p><img src="img/core-hoodie-2.webp" alt="" loading="lazy" width="640" height="760"></article>
+  <article class="g2"><h3>Modern and trendy designs</h3><p>Boxy cuts, split colours and a logo that gets noticed.</p><img src="img/varsity-jacket-1-back.webp" alt="" loading="lazy" width="640" height="760"></article>
+  <article class="g3"><h3>Great comfort and style</h3><p>Soft on the inside, sharp on the outside, easy all day.</p><img src="img/bloom-dress-0.webp" alt="" loading="lazy" width="640" height="760"></article>
+  <article class="g4"><h3>Quality products at great prices</h3><p>A full look, top and trousers, without the premium price tag.</p><img src="img/cargo-trouser-0.webp" alt="" loading="lazy" width="640" height="760"></article></section>
+<section id="launch"><svg class="logo draw" viewBox="150 50 352 292" aria-hidden="true"><path class="w" d="M264 58L337 58L331 99L290 99L278 161L273 145L273 136L280 88ZM405 58L494 58L401 264L342 287L350 200L331 230L358 104L363 96L393 123L394 161L427 89Z"/><path class="n" fill-rule="evenodd" d="M175 107L253 107L279 191L298 107L350 107L305 312L275 335L232 214L210 316L158 316L197 137ZM213 118L220 115L227 118L234 115L241 118L257 151L252 156L242 145L242 159L213 159L213 145L202 156L197 152Z"/></svg><div><h2 class="split">Launching soon</h2><p>Stay connected with our channel for exclusive updates, new arrivals, launch announcements and special offers.</p><div id="chan"></div></div></section>
+</main>
+<footer><b class="wm" aria-hidden="true">NEXTWEAR</b><div><p>NEXTWEAR. Wear your style.</p><p>Prices are samples until launch.</p></div></footer>
+<dialog id="quick" aria-label="Product"></dialog>
+<dialog id="bag" aria-label="Your bag"></dialog>
+<div id="toast" role="status"></div>
+<noscript><style>#curtain{display:none}</style></noscript>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
